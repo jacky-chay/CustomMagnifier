@@ -1,0 +1,2 @@
+# CustomMagnifier
+CustomMagnifier
