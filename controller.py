@@ -31,7 +31,7 @@ class MainController(QMainWindow):
 
     def setup_ui(self):
         # Prevent window resizing
-        self.setFixedSize(QSize(360, 420))
+        self.setFixedSize(QSize(360, 450))
         
         # Main widget and layout
         central_widget = QWidget(self)
@@ -137,6 +137,12 @@ class MainController(QMainWindow):
         settings_layout.addWidget(self.slider_fps)
 
         main_layout.addWidget(settings_group)
+        
+        # Footer Credits
+        footer_label = QLabel("Developed by Jacky Chay (jackychay@live.com)", self)
+        footer_label.setStyleSheet("color: #656565; font-size: 10px; margin-top: 6px;")
+        footer_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        main_layout.addWidget(footer_label)
         
         # Initial state setup
         self.update_ui_state()

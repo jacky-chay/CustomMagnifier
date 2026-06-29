@@ -79,3 +79,9 @@ CustomMagnifier/
    - Change Framerate Limit (up to 60 FPS).
    - Toggle **Always on Top** or **Click-Through** overlay behavior.
    - Freeze the screen snapshot using the **Freeze/Resume** buttons.
+
+---
+
+## Credits
+
+Developed by **Jacky Chay** ([jackychay@live.com](mailto:jackychay@live.com)).
